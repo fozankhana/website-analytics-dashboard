@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+*.mmdb
+.DS_Store
+Thumbs.db
+*.log
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+query_pgadmin.py
